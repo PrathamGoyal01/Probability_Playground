@@ -1,0 +1,3 @@
+Strategy,Wins,Total Simulations,Experimental Probability (%),Theoretical Probability (%)
+Stay,3306,10000,33.06,33.3333
+Switch,6694,10000,66.94,66.6667

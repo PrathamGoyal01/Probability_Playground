@@ -1,0 +1,18 @@
+Experiment,Event,Occurrences,Experimental Probability (%),Theoretical Probability (%),Difference (%)
+Single Card,Ace,755,7.55,7.6923,0.1423
+Single Card,King,773,7.73,7.6923,0.0377
+Single Card,Heart,2488,24.88,25.0,0.12
+Two Cards,Two Aces,44,0.44,0.4525,0.0125
+Two Cards,Same Suit,2369,23.69,23.5294,0.1606
+Two Cards,At Least One Ace,1550,15.5,14.9321,0.5679
+Two Cards,Two Red Cards,2510,25.1,24.5098,0.5902
+Five Cards,Royal Flush,0,0.0,0.0002,0.0002
+Five Cards,Straight Flush,0,0.0,0.0014,0.0014
+Five Cards,Four of a Kind,5,0.05,0.024,0.026
+Five Cards,Full House,18,0.18,0.1441,0.0359
+Five Cards,Flush,16,0.16,0.1965,0.0365
+Five Cards,Straight,29,0.29,0.3925,0.1025
+Five Cards,Three of a Kind,201,2.01,2.1128,0.1028
+Five Cards,Two Pair,459,4.59,4.7539,0.1639
+Five Cards,One Pair,4277,42.77,42.2569,0.5131
+Five Cards,High Card,4995,49.95,50.1177,0.1677
